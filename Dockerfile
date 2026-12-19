@@ -1,5 +1,5 @@
 # builder
-FROM node:26.15.0-slim AS builder
+FROM node:26.15.1-slim AS builder
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
